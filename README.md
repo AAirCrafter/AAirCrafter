@@ -21,6 +21,10 @@
   <img height="30" alt="19712ec2f1982c5f75a26a19feaf1123" src="https://github.com/user-attachments/assets/b65d5eef-8114-4780-94d8-d4c570c7e0e8" /> 
   &nbsp;&nbsp;&nbsp; 
   <img width="30" alt="sql" src="https://github.com/user-attachments/assets/c7063d9c-d088-4b27-a42d-f9ac1018e46b" />
+  &nbsp;&nbsp;&nbsp;
+  <img height="36" alt="C#" src="https://github.com/user-attachments/assets/e6057e07-de3e-45f7-9aac-8054717ef4c9" />
+  &nbsp;&nbsp;&nbsp;
+  <img height="36" alt="php" src="https://github.com/user-attachments/assets/adfeff4f-58f4-423e-9195-7bdd1d6c2f01" />
 </p>
 
 &nbsp;&nbsp;&nbsp;
@@ -31,10 +35,6 @@
   <img height="33" alt="C" src="https://github.com/user-attachments/assets/2dff6674-7580-485d-9df5-c6d708d08a82" />
   &nbsp;&nbsp;&nbsp;
   <img width="30" alt="C++" src="https://github.com/user-attachments/assets/f213e035-ad83-4ec3-b428-e9c3d52fcea4" />
-  &nbsp;&nbsp;&nbsp;
-  <img height="36" alt="C#" src="https://github.com/user-attachments/assets/e6057e07-de3e-45f7-9aac-8054717ef4c9" />
-  &nbsp;&nbsp;&nbsp;
-  <img height="36" alt="php" src="https://github.com/user-attachments/assets/adfeff4f-58f4-423e-9195-7bdd1d6c2f01" />
 </p>
 
 &nbsp;&nbsp;&nbsp; 
