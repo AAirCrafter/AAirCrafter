@@ -22,9 +22,9 @@
   &nbsp;&nbsp;&nbsp; 
   <img width="30" alt="sql" src="https://github.com/user-attachments/assets/c7063d9c-d088-4b27-a42d-f9ac1018e46b" />
   &nbsp;&nbsp;&nbsp;
-  <img height="36" alt="C#" src="https://github.com/user-attachments/assets/e6057e07-de3e-45f7-9aac-8054717ef4c9" />
+  <img height="30" alt="C#" src="https://github.com/user-attachments/assets/e6057e07-de3e-45f7-9aac-8054717ef4c9" />
   &nbsp;&nbsp;&nbsp;
-  <img height="36" alt="php" src="https://github.com/user-attachments/assets/adfeff4f-58f4-423e-9195-7bdd1d6c2f01" />
+  <img height="30" alt="php" src="https://github.com/user-attachments/assets/adfeff4f-58f4-423e-9195-7bdd1d6c2f01" />
 </p>
 
 &nbsp;&nbsp;&nbsp;
