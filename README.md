@@ -35,6 +35,9 @@
   <img height="33" alt="C" src="https://github.com/user-attachments/assets/2dff6674-7580-485d-9df5-c6d708d08a82" />
   &nbsp;&nbsp;&nbsp;
   <img width="30" alt="C++" src="https://github.com/user-attachments/assets/f213e035-ad83-4ec3-b428-e9c3d52fcea4" />
+  &nbsp;&nbsp;&nbsp;
+  <img width="30" alt="ts" src="https://github.com/user-attachments/assets/e46c7e13-8c29-470c-83a1-8aee8dc504cd" />
+
 </p>
 
 &nbsp;&nbsp;&nbsp; 
