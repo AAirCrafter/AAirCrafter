@@ -8,12 +8,12 @@
   <text x="20" y="35" class="title">Most Used Languages</text>
   <text x="20" y="69" class="label">Java - 34.9%</text>
   <rect x="20" y="77" width="97" height="6" rx="3" fill="#70a5fd" />
-  <text x="20" y="109" class="label">JavaScript - 29.5%</text>
+  <text x="20" y="109" class="label">JavaScript - 29.6%</text>
   <rect x="20" y="117" width="82" height="6" rx="3" fill="#bf91f3" />
   <text x="20" y="149" class="label">Python - 9.4%</text>
   <rect x="20" y="157" width="26" height="6" rx="3" fill="#38bdae" />
-  <text x="20" y="189" class="label">CSS - 8.6%</text>
-  <rect x="20" y="197" width="24" height="6" rx="3" fill="#f7768e" />
+  <text x="20" y="189" class="label">CSS - 8.5%</text>
+  <rect x="20" y="197" width="23" height="6" rx="3" fill="#f7768e" />
   <text x="20" y="229" class="label">HTML - 6.7%</text>
   <rect x="20" y="237" width="18" height="6" rx="3" fill="#e0af68" />
   <text x="20" y="269" class="label">TypeScript - 6.5%</text>
